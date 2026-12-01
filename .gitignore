@@ -1,0 +1,9 @@
+.build/
+.swiftpm/
+.DS_Store
+shots/
+/.droppykit/
+.mcp.json
+.cursor/
+AGENTS.md
+CLAUDE.md

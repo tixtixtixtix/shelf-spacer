@@ -1,0 +1,42 @@
+{
+  "id": "shelf-spacer",
+  "name": "Shelf Spacer",
+  "version": "1.0.0",
+  "summary": "Adjust Home shelf height with a near-zero width spacer",
+  "description": "Shelf Spacer adds an invisible, near-zero width spacer widget to Droppy's Home shelf so you can control the exact height of your expanded notch alongside Now Playing or any other widget.\n\nPick a built-in height preset (such as 176 pt paired Now Playing or 192 pt solo Now Playing) or dial in a custom height and width in Droppy Settings. Changes apply automatically on the open shelf without restarting Droppy.",
+  "category": "Productivity",
+  "kit": {
+    "abi": 1,
+    "minAPI": "1.30.0"
+  },
+  "minAppVersion": "15.3.0",
+  "minMacOS": "14.0",
+  "capabilities": [],
+  "surfaces": [
+    "shelf-widget",
+    "settings-pane"
+  ],
+  "icon": "ShelfSpacer.icon",
+  "creator": {
+    "name": "Tixul",
+    "kind": "community",
+    "url": "https://github.com/tixtixtixtix",
+    "avatar": "Creator.png",
+    "gitlab": "d4niugly"
+  },
+  "source": {
+    "repository": "https://github.com/tixtixtixtix/shelf-spacer",
+    "license": "MIT"
+  },
+  "screenshots": [],
+  "keywords": [
+    "spacer",
+    "spacing",
+    "height",
+    "width",
+    "shelf",
+    "notch",
+    "layout",
+    "now playing"
+  ]
+}
